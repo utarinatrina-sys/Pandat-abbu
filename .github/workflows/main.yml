@@ -1,0 +1,1 @@
+sudo apt update && sudo apt upgrade -y && sudo apt install -y xfce4 xfce4-goodies xrdp firefox && sudo systemctl enable xrdp && sudo systemctl start xrdp && echo "xfce4-session" > ~/.xsession && sudo useradd -m -s /bin/bash pandat && echo "pandat:Pandatabbu@123" | sudo chpasswd && sudo usermod -aG sudo pandat && sudo systemctl restart xrdp && curl ifconfig.me
